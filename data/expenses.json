@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-02-07",
+        "amount": 280.0,
+        "category": "food",
+        "description": "lunch at MCD"
+    },
+    {
+        "date": "2026-01-12",
+        "amount": 300.0,
+        "category": "travel",
+        "description": "bike ride"
+    }
+]
